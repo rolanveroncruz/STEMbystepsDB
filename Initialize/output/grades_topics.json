@@ -1,0 +1,377 @@
+{
+    "curriculum": [
+        {
+            "name": "Grade 1",
+            "skills": [
+                {
+                    "name": "Numbers and Number Sense",
+                    "topics": [
+                        "Whole numbers up to 100",
+                        "Ordinal numbers up to 10th",
+                        "Money up to PhP100",
+                        "Addition and subtraction of whole numbers",
+                        "Fractions (1/2 and 1/4)"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "Four basic shapes",
+                        "3-dimensional objects"
+                    ]
+                },
+                {
+                    "name": "Measurement",
+                    "topics": [
+                        "Time (days of the week, months of the year)",
+                        "Linear measurement using non-standard units"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 2",
+            "skills": [
+                {
+                    "name": "Numbers and Number Sense",
+                    "topics": [
+                        "Whole numbers up to 1000",
+                        "Ordinal numbers up to 20th",
+                        "Money up to PhP1000",
+                        "Multiplication and division of whole numbers",
+                        "Unit fractions"
+                    ]
+                },
+                {
+                    "name": "Geometry and Patterns",
+                    "topics": [
+                        "Shapes",
+                        "Symmetry",
+                        "Tessellations",
+                        "Repeating patterns"
+                    ]
+                },
+                {
+                    "name": "Measurement",
+                    "topics": [
+                        "Time",
+                        "Length",
+                        "Mass",
+                        "Capacity"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 3",
+            "skills": [
+                {
+                    "name": "Numbers and Number Sense",
+                    "topics": [
+                        "Whole numbers up to 10,000",
+                        "Addition and subtraction including money",
+                        "Multiplication and division of whole numbers",
+                        "Proper, improper, and mixed fractions"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "Parallel, intersecting, and perpendicular lines",
+                        "Congruence",
+                        "Symmetry"
+                    ]
+                },
+                {
+                    "name": "Measurement and Statistics",
+                    "topics": [
+                        "Area",
+                        "Conversion of units",
+                        "Bar graphs"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 4",
+            "skills": [
+                {
+                    "name": "Numbers and Number Sense",
+                    "topics": [
+                        "Whole numbers up to 100,000",
+                        "Multiplication and division of large numbers",
+                        "Order of operations (MDAS)",
+                        "Factors and multiples (GCF and LCM)",
+                        "Addition and subtraction of fractions",
+                        "Decimals"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "Angles",
+                        "Triangles",
+                        "Quadrilaterals"
+                    ]
+                },
+                {
+                    "name": "Measurement",
+                    "topics": [
+                        "Perimeter",
+                        "Area",
+                        "Volume"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 5",
+            "skills": [
+                {
+                    "name": "Numbers and Number Sense",
+                    "topics": [
+                        "Whole numbers up to 10,000,000",
+                        "Divisibility rules",
+                        "Order of operations (PMDAS)",
+                        "Multiplication and division of fractions",
+                        "Ratio and proportion",
+                        "Percent"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "Polygons (5 or more sides)",
+                        "Circles",
+                        "Spatial figures"
+                    ]
+                },
+                {
+                    "name": "Measurement",
+                    "topics": [
+                        "Circumference",
+                        "Area of a circle",
+                        "Volume of cubes and rectangular prisms"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 6",
+            "skills": [
+                {
+                    "name": "Numbers and Number Sense",
+                    "topics": [
+                        "Operations on fractions and decimals",
+                        "Ratio, proportion, and percent applications",
+                        "Integers"
+                    ]
+                },
+                {
+                    "name": "Geometry and Patterns",
+                    "topics": [
+                        "Spatial figures",
+                        "Sequences and expressions"
+                    ]
+                },
+                {
+                    "name": "Measurement and Statistics",
+                    "topics": [
+                        "Surface area",
+                        "Volume",
+                        "Meter reading (electric/water)",
+                        "Pie graphs",
+                        "Experimental and theoretical probability"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 7",
+            "skills": [
+                {
+                    "name": "Numbers and Number Sense",
+                    "topics": [
+                        "Sets and set operations",
+                        "Venn diagrams",
+                        "Real number system",
+                        "Scientific notation"
+                    ]
+                },
+                {
+                    "name": "Measurement",
+                    "topics": [
+                        "English and Metric systems",
+                        "Conversion of units"
+                    ]
+                },
+                {
+                    "name": "Algebra",
+                    "topics": [
+                        "Algebraic expressions",
+                        "Polynomials",
+                        "Laws of exponents",
+                        "Linear equations and inequalities in one variable"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "Points, lines, and planes",
+                        "Angles",
+                        "Polygons"
+                    ]
+                },
+                {
+                    "name": "Statistics",
+                    "topics": [
+                        "Data collection and presentation",
+                        "Measures of central tendency (Mean, Median, Mode)",
+                        "Measures of variability (Range, Variance, Standard Deviation)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 8",
+            "skills": [
+                {
+                    "name": "Algebra",
+                    "topics": [
+                        "Factoring polynomials",
+                        "Rational algebraic expressions",
+                        "Linear equations and inequalities in two variables",
+                        "Systems of linear equations",
+                        "Linear functions"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "If-then statements and logic",
+                        "Triangle congruence",
+                        "Triangle inequalities",
+                        "Parallel and perpendicular lines"
+                    ]
+                },
+                {
+                    "name": "Probability",
+                    "topics": [
+                        "Basic concepts of probability",
+                        "Counting techniques"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 9",
+            "skills": [
+                {
+                    "name": "Algebra",
+                    "topics": [
+                        "Quadratic equations",
+                        "Quadratic inequalities",
+                        "Quadratic functions",
+                        "Variations (direct, inverse, joint, combined)"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "Parallelograms and trapezoids",
+                        "Proportion and similarity",
+                        "Right triangle trigonometry (SOH-CAH-TOA)",
+                        "Oblique triangles (Laws of Sines and Cosines)"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 10",
+            "skills": [
+                {
+                    "name": "Algebra",
+                    "topics": [
+                        "Arithmetic sequences and series",
+                        "Geometric sequences and series",
+                        "Polynomial functions"
+                    ]
+                },
+                {
+                    "name": "Geometry",
+                    "topics": [
+                        "Circles (chords, arcs, central angles, inscribed angles)",
+                        "Tangents and secants",
+                        "Coordinate geometry (Distance formula, Equation of a circle)"
+                    ]
+                },
+                {
+                    "name": "Statistics and Probability",
+                    "topics": [
+                        "Permutations and combinations",
+                        "Probability of compound events"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 11",
+            "skills": [
+                {
+                    "name": "General Mathematics",
+                    "topics": [
+                        "Functions and their graphs",
+                        "Rational functions",
+                        "Inverse functions",
+                        "Exponential functions",
+                        "Logarithmic functions",
+                        "Simple and compound interest",
+                        "Annuities",
+                        "Propositional logic"
+                    ]
+                },
+                {
+                    "name": "Statistics and Probability",
+                    "topics": [
+                        "Random variables",
+                        "Probability distributions",
+                        "Normal distribution",
+                        "Sampling and sampling distributions",
+                        "Estimation of parameters",
+                        "Hypothesis testing",
+                        "Correlation and regression"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Grade 12",
+            "skills": [
+                {
+                    "name": "Pre-Calculus (STEM)",
+                    "topics": [
+                        "Conic sections (Circle, Parabola, Ellipse, Hyperbola)",
+                        "Non-linear systems",
+                        "Series and mathematical induction",
+                        "Circular functions",
+                        "Trigonometric identities",
+                        "Inverse trigonometric functions",
+                        "Polar coordinate system"
+                    ]
+                },
+                {
+                    "name": "Basic Calculus (STEM)",
+                    "topics": [
+                        "Limits and continuity",
+                        "Derivatives",
+                        "Rules of differentiation",
+                        "Optimization problems",
+                        "Integrals (Antiderivatives)",
+                        "Riemann sums",
+                        "Fundamental Theorem of Calculus"
+                    ]
+                }
+            ]
+        }
+    ]
+}
