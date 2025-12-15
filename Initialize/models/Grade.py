@@ -2,7 +2,6 @@ from sqlalchemy import Column, Integer, String, ForeignKey
 from sqlalchemy.orm import relationship
 from Initialize.database import Base
 
-
 class Grade(Base):
 	__tablename__ = 'grade'
 	id = Column(Integer, primary_key=True, index=True)
@@ -26,3 +25,4 @@ class Topic(Base):
 	name = Column(String)
 	subject_id = Column(Integer, ForeignKey('subject.id'))
 	subject = relationship("Subject", back_populates="topics")
+	questions = relationship("Question", back_populates="topic")
